@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Popless</title>
+  </head>
+  <body>
+    <main class="popup stack">
+      <div class="row">
+        <h1>Popless</h1>
+        <span id="page-count" class="muted"></span>
+      </div>
+      <section id="site-section" class="stack" hidden>
+        <strong id="site"></strong>
+        <label class="choice">
+          <input type="checkbox" id="popup" />
+          <span data-i18n="blockPopups"></span>
+        </label>
+        <label class="choice">
+          <input type="checkbox" id="notification" />
+          <span data-i18n="blockNotifications"></span>
+        </label>
+        <p id="reload-row" class="notice row" hidden>
+          <span data-i18n="reloadToApply"></span>
+          <button type="button" class="primary" id="reload" data-i18n="reload"></button>
+        </p>
+      </section>
+      <p id="unsupported" class="notice muted" data-i18n="notOnThisPage" hidden></p>
+      <p class="muted" data-i18n="scamAlwaysOn"></p>
+      <p class="muted" id="totals"></p>
+      <p><a href="#" id="cleanup" data-i18n="cleanupLink"></a></p>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

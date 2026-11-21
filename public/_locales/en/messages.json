@@ -1,0 +1,155 @@
+{
+  "extName": {
+    "message": "Popless: Pop-up Blocker & Fake Virus Alert Stopper",
+    "description": "Store and toolbar name. Max 75 characters. Keep \"Popless\"."
+  },
+  "extDescription": {
+    "message": "Blocks pop-ups, fake virus warnings and notification spam. Free and open source, no tracking.",
+    "description": "Max 132 characters."
+  },
+  "blockedPopup": {
+    "message": "Popless blocked a pop-up.",
+    "description": "Message in the corner of a web page."
+  },
+  "blockedPopups": {
+    "message": "Popless blocked $COUNT$ pop-ups on this page.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "blockedNotification": {
+    "message": "Popless blocked this site from asking to show notifications."
+  },
+  "openIt": {
+    "message": "Open it",
+    "description": "Button: opens the blocked pop-up in a new tab."
+  },
+  "allowSite": {
+    "message": "Allow on this site"
+  },
+  "allowedReload": {
+    "message": "Allowed on this site. Reload the page to apply."
+  },
+  "reload": {
+    "message": "Reload"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "rescueTitle": {
+    "message": "Stop. This is a scam.",
+    "description": "Shown over a fake virus warning page. Plain, calm words: many readers are elderly."
+  },
+  "rescueText": {
+    "message": "This page is a fake virus warning. Your computer is not infected."
+  },
+  "rescueAdvice": {
+    "message": "Do not call the phone number. Do not install anything and do not let anyone connect to your computer."
+  },
+  "rescueLeave": {
+    "message": "Get me out of here",
+    "description": "Closes the scam page."
+  },
+  "rescueStay": {
+    "message": "This is a mistake, show the page"
+  },
+  "rescueBy": {
+    "message": "Warning by Popless, the pop-up blocker you installed."
+  },
+  "blockedOnPage": {
+    "message": "Blocked on this page: $COUNT$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "blockPopups": {
+    "message": "Block pop-ups on this site"
+  },
+  "blockNotifications": {
+    "message": "Block notification requests on this site"
+  },
+  "reloadToApply": {
+    "message": "Reload the page to apply."
+  },
+  "notOnThisPage": {
+    "message": "Popless does not run on this page."
+  },
+  "scamAlwaysOn": {
+    "message": "Fake virus warnings are checked on every site."
+  },
+  "totals": {
+    "message": "Pop-ups blocked: $POPUPS$. Notification requests blocked: $NOTIFICATIONS$. Fake warnings stopped: $SCAMS$.",
+    "description": "Counted on this device only.",
+    "placeholders": {
+      "popups": {
+        "content": "$1",
+        "example": "12"
+      },
+      "notifications": {
+        "content": "$2",
+        "example": "3"
+      },
+      "scams": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "cleanupLink": {
+    "message": "Getting spam notifications? Clean them up"
+  },
+  "cleanupTitle": {
+    "message": "Clean up spam notifications"
+  },
+  "cleanupIntro": {
+    "message": "A site you allowed once can keep sending notifications, even when it is closed. Remove the ones you do not want."
+  },
+  "cleanupChrome1": {
+    "message": "Open your notification settings with the button below."
+  },
+  "cleanupChrome2": {
+    "message": "Under \"Allowed to send notifications\", find the sites you do not know or do not want."
+  },
+  "cleanupChrome3": {
+    "message": "Click the three dots next to each one and choose Remove."
+  },
+  "cleanupFirefox1": {
+    "message": "Open the Firefox menu, then Settings, then Privacy & Security."
+  },
+  "cleanupFirefox2": {
+    "message": "Scroll down to Permissions and click Settings next to Notifications."
+  },
+  "cleanupFirefox3": {
+    "message": "Select the sites you do not want, click Remove Website, then Save Changes."
+  },
+  "cleanupOpen": {
+    "message": "Open notification settings"
+  },
+  "cleanupAfter": {
+    "message": "Popless stops new sites from asking, so removed sites cannot come back by themselves."
+  },
+  "safeTitle": {
+    "message": "You are safe"
+  },
+  "safeText": {
+    "message": "Popless closed a fake virus warning. Your computer is fine: the page only pretended to find a virus, to make you call scammers."
+  },
+  "safeTipsTitle": {
+    "message": "Good to know"
+  },
+  "safeTip1": {
+    "message": "Real virus warnings never show a phone number. Microsoft and Apple never ask you to call them."
+  },
+  "safeTip2": {
+    "message": "If you already called, hang up. Do not pay, and do not let them connect to your computer. If they did, turn off the internet and ask someone you trust for help."
+  },
+  "safeTip3": {
+    "message": "If you paid or gave out a password, call your bank and change your passwords."
+  }
+}
