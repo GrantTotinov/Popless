@@ -48,7 +48,7 @@ Cross-browser extension: blocks pop-ups and pop-unders, stops fake "your compute
 - **M2 UI.** Welcome page on install (Firefox: check `permissions.contains` for host access and ask if missing), settings page (allowed sites with remove buttons, totals, review prompt after 10 blocks + 7 days, report link with version/browser/language only, coffee/Sponsors, links to the other extensions), icon, issue templates.
 - **M3 i18n.** 19 locales like the other extensions (store plan names EN, DE, FR, ES, PT-BR, IT, PL, BG, TR, RO first; RO is new). Translate the scam phrase lists in `src/lib/scam.ts` for the same languages and add samples to `test/scam.test.ts`.
 - **M4 Cross-browser.** `pnpm e2e:edge` (installed Edge) and `pnpm e2e:firefox` (WebDriver BiDi), copied from PixelSave.
-- **M5 Store packaging.** Store images (before/after fake warning), listing, privacy and permission justifications (host access explained), RELEASING, release and submit workflows.
+- **M5 Store packaging: partly done (2026-12-06, ahead of M2-M4).** Icon and store images come from Grant's own designs: `public/icon/128.png` (96 px artwork, 16 px padding) and 16/32/48 cut from it, `store/assets/` (5 screenshots, both promo tiles, store icon). `store/listing/en.md`, `store/privacy.md` (single purpose, permission justifications), `PRIVACY.md`. Still to do: Edge 300 x 300 logo, other locales, RELEASING, release and submit workflows.
 
 ## Known limits (ponytail comments in code)
 
